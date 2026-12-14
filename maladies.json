@@ -1,0 +1,95 @@
+{
+  "healthy": {
+    "nom": "Feuille saine",
+    "type": "Aucun symptôme visible sur la feuille",
+    "description": "Une feuille saine est d'un vert franc, sans taches ni déformation. Le modèle n'examine que la photo de la feuille : une plante peut avoir des symptômes sur les tiges ou les racines sans que la feuille le montre.",
+    "symptomes": [
+      "Feuille d'un vert uniforme",
+      "Aucune tache, aucun jaunissement, aucune déformation"
+    ],
+    "gestion": [
+      "Surveiller régulièrement les feuilles, les tiges et les racines.",
+      "En cas de doute, demander l'avis d'un technicien agricole."
+    ],
+    "sources": ["IITA (2025), Pests and Diseases of Cassava: A Field Identification Guide"]
+  },
+  "cmd": {
+    "nom": "Mosaïque du manioc (CMD)",
+    "type": "Maladie virale",
+    "description": "Maladie causée par un virus, transmise par un insecte (l'aleurode Bemisia tabaci) et par les boutures infectées.",
+    "symptomes": [
+      "Mosaïque : plages jaune pâle à presque blanches mêlées à des plages vertes, souvent près de la base de la feuille",
+      "Feuilles déformées ou enroulées, de taille réduite",
+      "Plants rabougris, peu ou pas de tubercules dans les cas graves"
+    ],
+    "gestion": [
+      "Planter des variétés résistantes à la mosaïque.",
+      "Arracher et détruire les plants infectés et leurs débris.",
+      "Utiliser des boutures saines, certifiées sans virus."
+    ],
+    "sources": ["IITA (2025), Pests and Diseases of Cassava: A Field Identification Guide"]
+  },
+  "cbsd": {
+    "nom": "Striure brune du manioc (CBSD)",
+    "type": "Maladie virale",
+    "description": "Maladie causée par un virus, transmise par les aleurodes et les boutures infectées. Les symptômes varient selon la partie de la plante.",
+    "symptomes": [
+      "Feuilles : jaunissement le long des nervures, taches jaunes",
+      "Tiges : stries brunes, parfois dessèchement des extrémités",
+      "Racines : zones brunes à l'intérieur de la chair, racines étranglées (ces signes ne sont visibles ni sur la photo ni pour le modèle)"
+    ],
+    "gestion": [
+      "Planter des variétés résistantes ou tolérantes à la striure brune.",
+      "Arracher et détruire les plants infectés et leurs débris.",
+      "Utiliser des boutures saines, certifiées sans virus."
+    ],
+    "sources": ["IITA (2025), Pests and Diseases of Cassava: A Field Identification Guide"]
+  },
+  "cbb": {
+    "nom": "Bactériose du manioc (CBB)",
+    "type": "Maladie bactérienne",
+    "description": "Maladie causée par une bactérie (Xanthomonas) qui se déplace de la feuille vers les tiges.",
+    "symptomes": [
+      "Petites taches anguleuses d'aspect détrempé sur la feuille, souvent près des nervures",
+      "Stries sur les tiges",
+      "Dans les cas graves : extrémités des tiges noircies, dessèchement des branches ou de toute la plante"
+    ],
+    "gestion": [
+      "Planter des variétés résistantes à la bactériose.",
+      "Pratiquer la rotation des cultures.",
+      "Garder les champs propres pour réduire la quantité de bactéries."
+    ],
+    "sources": ["IITA (2025), Pests and Diseases of Cassava: A Field Identification Guide"]
+  },
+  "cgm": {
+    "nom": "Acarien vert du manioc (CGM)",
+    "type": "Ravageur (un acarien, pas une maladie)",
+    "description": "Minuscule acarien d'environ 0,8 mm, difficile à voir sans loupe, qui pique les feuilles et se nourrit de leur sève. Il est surtout actif en saison sèche et ensoleillée.",
+    "symptomes": [
+      "Petites taches jaunes sur le dessus des feuilles, pouvant s'étendre",
+      "Feuilles qui s'enroulent ou se déforment, surtout sur les bords",
+      "Croissance ralentie en cas d'attaque prolongée"
+    ],
+    "gestion": [
+      "Pratiquer la rotation des cultures.",
+      "Retirer les feuilles infestées.",
+      "Maintenir la plante en bonne santé par une irrigation et une fertilisation adaptées."
+    ],
+    "sources": ["IITA (2025), Pests and Diseases of Cassava: A Field Identification Guide"]
+  },
+  "brown_leaf_spot": {
+    "nom": "Taches brunes des feuilles",
+    "type": "Maladie fongique (champignon)",
+    "description": "Maladie causée par un champignon qui vit dans les feuilles malades, sur la plante ou au sol, et se propage par le vent et les éclaboussures de pluie. Elle est généralement considérée comme d'importance mineure.",
+    "symptomes": [
+      "Taches rondes puis anguleuses, limitées par les nervures",
+      "Brunes sur le dessus, avec une bordure sombre, parfois entourées d'un halo jaune",
+      "Surtout sur les feuilles plus âgées, qui peuvent jaunir, sécher et tomber"
+    ],
+    "gestion": [
+      "Appliquer de bonnes pratiques culturales et garder le champ propre.",
+      "Pour un éventuel traitement, demander conseil à un technicien agricole."
+    ],
+    "sources": ["Pacific Pests, Pathogens and Weeds : Cassava brown leaf spot (ACIAR)"]
+  }
+}
